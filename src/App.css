@@ -1,0 +1,74 @@
+/* The main container wrapping the whole layout */
+.game {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: sans-serif;
+  margin: 0px;
+  background-color: rgb(192, 167, 167);
+}
+
+/* Adds space between the board and the history list */
+/* Removes default list numbering/bullets */
+.game-info ol {
+  padding-left: 0;
+  list-style: none;
+   font-size: 9rem;
+}
+
+/* Spaces out and styles each history button */
+.game-info li {
+  margin-bottom: 8px;
+  margin-left: 40px;       /* Pushes it right to create a clean gap */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+ 
+}
+
+.game-info button {
+  background: #7c2004;
+  color: white;
+  border: none;
+  padding: 9px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+
+
+/* Text status at the top */
+.status {
+  margin-right: 10px;
+  font-weight: bold;
+  font-size: 4.2rem;
+}
+
+/* Forces the square buttons inside it to sit side-by-side */
+.board-row {
+  display: flex;
+}
+
+/* Styles the individual grid squares */
+.square {
+  background: #8a4e4e;
+  border: 1px solid #d4c9c9;
+  float: left;
+  font-size: 80px;
+  font-weight: bold;
+  line-height: 34px;
+  height: 200px;
+  width: 200px;
+  margin-right: -1px;
+  margin-top: -1px;
+  padding: 0;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* Slight visual feedback when hovering over a square */
+.square:hover {
+  background: #e9caca;
+}
